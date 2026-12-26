@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godfroid Idy, développement d’applications</title>
+<meta name="description" content="Portfolio de Godfroid Idy, en troisième année d’informatique de gestion à la HELHa. À la recherche d’un stage ou d’un emploi en développement d’applications.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Geist:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="proof">
+  <div class="container nav">
+    <a class="nav__name" href="#contenu">Godfroid Idy</a>
+    <nav aria-label="Navigation principale">
+      <a href="#harf">Harf</a>
+      <a href="#competences">Compétences</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+  <main id="contenu">
+  <div class="proof proof--hero">
+  <section class="container hero">
+    <div class="hero__text">
+      <h1>Je développe des applications web.</h1>
+      <p class="lead">En bac 3 d’informatique de gestion à la HELHa, je cherche un stage ou un emploi.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="mailto:wirozz.idy@gmail.com">M’écrire</a>
+        <a class="btn" href="#harf">Voir mon projet</a>
+      </div>
+    </div>
+    <div class="hero__screens">
+      <img class="screen" src="img/harf-accueil.png" width="804" height="1624" alt="Écran d’accueil de Harf : les paliers, la progression et la prochaine leçon" fetchpriority="high">
+      <img class="screen" src="img/harf-trace.png" width="804" height="1624" alt="Exercice de Harf : la lettre Bâ tracée au doigt et validée">
+    </div>
+  </section>
+  </div>
+
+  <section class="container section" id="harf">
+    <div class="head">
+      <h2>Harf, pour apprendre à lire l’arabe</h2>
+      <div>
+        <p class="lead">Une application web qui mène un francophone de la première lettre à un texte simple. Elle s’adresse aussi aux classes.</p>
+        <p class="link"><a href="https://harf-arabe.pages.dev">Ouvrir Harf en ligne</a></p>
+      </div>
+    </div>
+    <div class="gallery">
+      <figure><img class="screen" src="img/harf-alphabet.png" width="804" height="1624" loading="lazy" alt="Tableau de l’alphabet arabe dans Harf"><figcaption>Les 28 lettres, avec leur son et leurs formes.</figcaption></figure>
+      <figure><img class="screen" src="img/harf-question.png" width="804" height="1624" loading="lazy" alt="Question à quatre réponses sur le nom d’une lettre"><figcaption>Des leçons courtes, réparties en 7 paliers.</figcaption></figure>
+      <figure><img class="screen" src="img/harf-vocabulaire.png" width="804" height="1624" loading="lazy" alt="Liste des thèmes de vocabulaire dans Harf"><figcaption>228 mots en 19 thèmes, revus par répétition espacée.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="container section code">
+      <div class="code__text">
+        <h2>Ne jamais perdre une leçon</h2>
+        <p>On peut commencer sur son téléphone, continuer hors connexion, puis ouvrir Harf sur un ordinateur. Deux progressions différentes existent alors.</p>
+        <p>Harf ne remplace pas l’une par l’autre : il les fusionne et garde le meilleur résultat de chaque leçon.</p>
+      </div>
+      <figure>
+        <pre tabindex="0" aria-label="Extrait de code JavaScript"><code>merge(remote, sameDevice = false) {
+  const d = this.data;
+  d.xp = Math.max(d.xp, remote.xp || 0);
+  // …
+  for (const [id, v] of
+       Object.entries(remote.lessons || {})) {
+    d.lessons[id] = {
+      stars: Math.max(this.lessonStars(id),
+                      v.stars || 0)
+    };
+  }
+  // …
+}</code></pre>
+        <figcaption>Extrait de storage.js, remis en page.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2>Les autres choix techniques</h2>
+    <dl class="rows">
+      <div><dt>Des données cloisonnées</dt><dd>Les règles d’accès sont dans la base PostgreSQL (Row Level Security) : un prof ne voit que les élèves de ses propres classes.</dd></div>
+      <div><dt>Utilisable hors connexion</dt><dd>Un service worker garde l’application sur l’appareil. Elle s’installe comme une app depuis le navigateur.</dd></div>
+      <div><dt>Sans framework</dt><dd>HTML, CSS et JavaScript, sans étape de compilation. Chaque envoi sur GitHub met le site à jour via Cloudflare Pages.</dd></div>
+      <div><dt>Assisté par IA</dt><dd>Je développe Harf avec Claude Code, un assistant de programmation.</dd></div>
+    </dl>
+  </section>
+
+  <section class="container section state">
+    <h2>Où en est le projet</h2>
+    <ol>
+      <li><h3>En ligne</h3><p>Le site, les comptes, les classes et les devoirs, depuis novembre 2026.</p></li>
+      <li><h3>En cours</h3><p>L’app iPhone : le projet Capacitor est créé et testé sur simulateur.</p></li>
+      <li><h3>Prévu</h3><p>La publication sur l’App Store et un contenu pour les anglophones.</p></li>
+    </ol>
+  </section>
+
+  <section class="band" id="competences">
+    <div class="container section skills">
+      <h2>Compétences</h2>
+      <dl class="rows">
+        <div><dt>Pratiquées dans Harf</dt><dd>JavaScript, HTML, CSS, SQL, Supabase, Git et GitHub</dd></div>
+        <div><dt>Étudiées</dt><dd>C#, PHP, Java</dd></div>
+        <div><dt>En apprentissage</dt><dd>Swift, et l’arabe</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="container section contact" id="contact">
+    <h2>Un stage ou un poste à proposer ?</h2>
+    <div>
+      <p class="mail"><a href="mailto:wirozz.idy@gmail.com">wirozz.idy@gmail.com</a></p>
+    </div>
+  </section>
+  </main>
+
+<footer class="container foot">
+  <p>Godfroid Idy</p>
+  <p>Études d’informatique de gestion, HELHa, Montignies-sur-Sambre</p>
+</footer>
+</body>
+</html>
