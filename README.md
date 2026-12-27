@@ -1,13 +1,15 @@
 # Portfolio de Godfroid Idy
 
-Site d'une page en HTML, CSS et JavaScript, sans framework ni étape de compilation.
+En ligne : https://godfroid-idy.pages.dev
 
-Une seule règle de mouvement : tout partage la même largeur, et ce qu'on regarde prend la place.
+HTML, CSS et JavaScript, sans étape de compilation. Ouvrir `index.html` à travers un petit serveur local
+(par exemple `npx serve`), car la 3D charge ses images par HTTP.
 
-- `index.html` : le contenu
-- `style.css` : les couleurs et la mise en page
-- `motion.js` : l'alphabet étirable (chaque lettre est redessinée à la largeur voulue) et les panneaux des projets
-- `img/` : captures de Planning, Harf et Défi Épargne, avec des données d'exemple
+- `index.html` : les textes. Chaque `section.scene` correspond à une pose des téléphones.
+- `style.css` : couleurs et tailles en haut du fichier.
+- `scene.js` : les téléphones en 3D. `POSES` règle leur place à chaque section, `SCREENS` leur écran.
+- `img/` : captures des applications, avec des données d'exemple.
+- `vendor/three.min.js` : Three.js r147, licence MIT.
 
-Les animations s'arrêtent si l'appareil demande de réduire les mouvements. Sans JavaScript, tout le contenu reste lisible.
-Pour voir le site, ouvrir `index.html` dans un navigateur.
+Sans WebGL, sans JavaScript ou avec les mouvements réduits, la page affiche des captures fixes.
+Police : Hanken Grotesk (SIL Open Font License). iPhone est une marque d'Apple Inc., qui n'est pas associée à ce site.

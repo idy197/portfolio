@@ -5,84 +5,108 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Godfroid Idy, développement d’applications</title>
 <meta name="description" content="Godfroid Idy, en bac 3 d’informatique de gestion à la HELHa, cherche un stage ou un emploi en développement d’applications.">
-<meta name="theme-color" content="#f0522f">
+<meta name="theme-color" content="#e6eaf2">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Radio+Canada:wdth,wght@75..100,300..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.onlyfonts.ai" crossorigin>
+<link rel="stylesheet" href="https://cdn.onlyfonts.ai/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('wait')</script>
+<script src="vendor/three.min.js" defer></script>
+<script src="scene.js" defer onerror="document.documentElement.classList.remove('wait')"></script>
 </head>
 <body>
-<a class="skip" href="#projets">Aller aux projets</a>
+<a class="skip" href="#planning">Aller aux projets</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <a class="bar__name" href="#accueil">Godfroid Idy</a>
+  <nav aria-label="Navigation principale">
+    <a href="#planning">Projets</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
 <main>
-<section class="hero" aria-labelledby="nom">
-  <h1 class="letters" id="nom" data-letters="GODFROID IDY"><span class="letters__text">Godfroid Idy</span></h1>
-  <div class="hero__foot">
-    <p>En bac 3 d’informatique de gestion, je cherche un stage ou un emploi en développement.</p>
-    <nav aria-label="Navigation principale">
-      <a href="#projets">Projets</a>
-      <a href="#parcours">Parcours</a>
-      <a href="mailto:wirozz.idy@gmail.com">M’écrire</a>
-    </nav>
+<section class="scene scene--first" id="accueil">
+  <div class="copy">
+    <h1>Je développe des applications pour le web et le téléphone.</h1>
+    <p>Je suis en bac 3 d’informatique de gestion à la HELHa et je cherche un stage ou un emploi.</p>
+    <p class="actions"><a class="btn" href="mailto:wirozz.idy@gmail.com">M’écrire</a><a href="#planning">Voir les projets</a></p>
+  </div>
+  <img class="still" src="img/planning-semaine.webp" width="804" height="1748" alt="">
+</section>
+
+<section class="scene" id="planning">
+  <div class="copy">
+    <h2>Planning</h2>
+    <p>Un agenda pour mes cours, mes révisions et mon travail. La vue semaine additionne mes heures de révision, jour par jour.</p>
+    <p class="made">JavaScript, HTML et CSS</p>
+  </div>
+  <img class="still" src="img/planning-semaine.webp" width="804" height="1748" loading="lazy" alt="Vue semaine de Planning, avec des données d’exemple">
+</section>
+
+<section class="scene">
+  <div class="copy">
+    <h3>Une journée à la fois</h3>
+    <p>On touche une heure pour ajouter un créneau, on balaie l’écran pour changer de jour. Tout est enregistré sur le téléphone.</p>
+  </div>
+  <img class="still" src="img/planning-jour.webp" width="804" height="1748" loading="lazy" alt="Vue d’une journée dans Planning">
+</section>
+
+<section class="scene" id="harf">
+  <div class="copy">
+    <h2>Harf</h2>
+    <p>Une application pour apprendre à lire l’arabe, de l’alphabet aux premiers textes. Les profs peuvent y suivre leur classe.</p>
+    <p class="made">JavaScript, SQL et Supabase</p>
+    <p><a href="https://harf-arabe.pages.dev">Ouvrir Harf</a></p>
+  </div>
+  <img class="still" src="img/harf-accueil.webp" width="804" height="1748" loading="lazy" alt="Accueil de Harf, avec les paliers et la prochaine leçon">
+</section>
+
+<section class="scene">
+  <div class="copy">
+    <h3>Écrire au doigt</h3>
+    <p>L’élève repasse sur la lettre, puis l’application vérifie son tracé.</p>
+  </div>
+  <img class="still" src="img/harf-trace-3.webp" width="804" height="1748" loading="lazy" alt="La lettre Bâ tracée au doigt et validée">
+</section>
+
+<section class="scene">
+  <div class="copy">
+    <h3>Deux appareils, une progression</h3>
+    <p>Harf réunit ce qui a été appris sur chaque appareil et garde le meilleur résultat de chaque leçon.</p>
+  </div>
+  <img class="still" src="img/harf-apres.webp" width="804" height="1748" loading="lazy" alt="Accueil de Harf après une première leçon réussie">
+</section>
+
+<section class="scene" id="epargne">
+  <div class="copy">
+    <h2>Défi Épargne</h2>
+    <p>Un carnet pour tenir deux mois sans dépenses inutiles. On y note aussi ce qu’on a renoncé à acheter. Il fonctionne sans compte et hors connexion.</p>
+    <p class="made">JavaScript, HTML et CSS</p>
+  </div>
+  <img class="still" src="img/epargne.webp" width="804" height="1748" loading="lazy" alt="Ajout d’un achat évité dans Défi Épargne">
+</section>
+
+<section class="scene" id="parcours">
+  <div class="copy">
+    <h2>Parcours</h2>
+    <dl>
+      <div><dt>Études</dt><dd>Informatique de gestion, HELHa Montignies-sur-Sambre. C#, PHP et Java.</dd></div>
+      <div><dt>Mes projets</dt><dd>JavaScript, HTML, CSS, SQL, Supabase et Git, avec l’aide de Claude Code.</dd></div>
+      <div><dt>J’apprends</dt><dd>Swift, et l’arabe.</dd></div>
+    </dl>
   </div>
 </section>
 
-<section class="projects" id="projets" aria-label="Projets">
-  <div class="panels">
-    <article class="panel panel--planning is-open">
-      <h2><button type="button" aria-expanded="true" aria-controls="p1"><span>Planning</span></button></h2>
-      <div class="panel__body" id="p1"><div class="panel__in">
-        <div class="panel__text">
-          <p class="panel__lead">Mes cours, mes révisions et mon travail dans un seul agenda, surligné comme au fluo.</p>
-          <p>Les créneaux qui se chevauchent se partagent la largeur, un cours peut revenir chaque semaine, et l’on passe d’un jour à l’autre en balayant l’écran.</p>
-          <p>JavaScript, HTML et CSS. Novembre 2026.</p>
-        </div>
-        <img src="img/planning.png" width="804" height="1624" alt="Vue semaine de Planning, remplie avec des données d’exemple">
-      </div></div>
-    </article>
-    <article class="panel panel--harf">
-      <h2><button type="button" aria-expanded="false" aria-controls="p2"><span>Harf</span></button></h2>
-      <div class="panel__body" id="p2"><div class="panel__in">
-        <div class="panel__text">
-          <p class="panel__lead">Apprendre à lire l’arabe, de la première lettre à un texte simple.</p>
-          <p>Les profs y créent des classes et donnent des devoirs. La progression faite sur deux appareils est fusionnée, pour ne perdre aucune leçon.</p>
-          <p>JavaScript, SQL et Supabase. En ligne depuis novembre 2026, app iPhone en préparation.</p>
-          <p><a href="https://harf-arabe.pages.dev">Ouvrir Harf</a></p>
-        </div>
-        <img src="img/harf.png" width="804" height="1624" alt="Accueil de Harf : les paliers et la prochaine leçon">
-      </div></div>
-    </article>
-    <article class="panel panel--epargne">
-      <h2><button type="button" aria-expanded="false" aria-controls="p3"><span>Défi Épargne</span></button></h2>
-      <div class="panel__body" id="p3"><div class="panel__in">
-        <div class="panel__text">
-          <p class="panel__lead">Tenir deux mois sans dépenses inutiles, et noter aussi ce qu’on n’a pas acheté.</p>
-          <p>L’app marche sans connexion et sans compte : les données restent sur le téléphone.</p>
-          <p>JavaScript, HTML et CSS. Décembre 2026.</p>
-        </div>
-        <img src="img/epargne.png" width="804" height="1624" alt="Ajout d’une entrée dans Défi Épargne : reçu, dépensé ou résisté">
-      </div></div>
-    </article>
+<section class="scene scene--last" id="contact">
+  <div class="copy">
+    <h2>Un stage ou un poste à proposer ?</h2>
+    <p>Écrivez-moi, je vous répondrai avec plaisir.</p>
+    <p><a class="mail" href="mailto:wirozz.idy@gmail.com">wirozz.idy@gmail.com</a></p>
   </div>
-</section>
-
-<section class="path" id="parcours" aria-labelledby="t-parcours">
-  <h2 id="t-parcours">Parcours</h2>
-  <div class="path__say">
-    <p>J’étudie C#, PHP et Java à la HELHa de Montignies-sur-Sambre.</p>
-    <p>Je construis mes projets en JavaScript, HTML, CSS et SQL.</p>
-    <p>J’apprends Swift, et l’arabe.</p>
-  </div>
-  <p class="path__note">Je travaille avec Claude Code, un assistant de programmation.</p>
-</section>
-
-<section class="contact" id="contact" aria-labelledby="t-contact">
-  <h2 class="letters" id="t-contact" data-letters="STAGE EMPLOI"><span class="letters__text">Stage, emploi</span></h2>
-  <p class="contact__mail"><a href="mailto:wirozz.idy@gmail.com">wirozz.idy@gmail.com</a></p>
 </section>
 </main>
-<script src="motion.js"></script>
 </body>
 </html>
